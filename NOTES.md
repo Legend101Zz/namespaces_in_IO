@@ -10,3 +10,6 @@
 - Hoist the null check so the slow path is only taken when it is needed.
 - Document the health endpoint so a failure names the thing that actually failed.
 - Document the read path so the cost is paid once instead of once per page.
+
+### 2026-07-02
+- Harden the retry ladder so the ordering holds across runs.
