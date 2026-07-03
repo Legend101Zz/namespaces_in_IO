@@ -13,3 +13,7 @@
 
 ### 2026-07-02
 - Harden the retry ladder so the ordering holds across runs.
+
+### 2026-07-03
+- Tighten the pagination cursor so the old behaviour stays reachable behind the same flag.
+- Audit the file watcher so a stale cache cannot outlive its source.
