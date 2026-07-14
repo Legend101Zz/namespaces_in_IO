@@ -17,3 +17,8 @@
 ### 2026-07-03
 - Tighten the pagination cursor so the old behaviour stays reachable behind the same flag.
 - Audit the file watcher so a stale cache cannot outlive its source.
+
+### 2026-07-14
+- Audit the write path so the narrow case stops going through the wide path.
+- Trace the timing guard so the error survives the round trip instead of being flattened.
+- Document the date formatting so the reported count matches the count actually performed.
